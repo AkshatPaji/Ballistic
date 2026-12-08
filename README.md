@@ -48,7 +48,6 @@ The game plan includes speed increases, smaller paddles, spikes, reversed contro
 - Ball, paddle, and center-line sprites: custom made for this project.
 - [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) by CodeMan38.
 
-## Built With
+## AI Usage
 
-- Godot Engine 4.7
-- GDScript
+AI was used during development to help debug errors, suggest improvements to the paddle and ball behavior, and write parts of the project documentation. The game code and changes were reviewed and adjusted for this project. ye i m still learning so please dont reduce hours i beg u :)
