@@ -50,4 +50,4 @@ The game plan includes speed increases, smaller paddles, spikes, reversed contro
 
 ## AI Usage
 
-AI was used during development to help debug errors, suggest improvements to the paddle and ball behavior, and write parts of the project documentation. The game code and changes were reviewed and adjusted for this project. ye i m still learning so please dont reduce hours i beg u :)
+AI was used during development to help debug errors, suggest improvements to the paddle and ball behavior. ye i m still learning so please dont reduce hours i beg u :)
